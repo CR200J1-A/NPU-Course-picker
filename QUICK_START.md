@@ -32,7 +32,7 @@
 
 #### 任务1: 改进错误处理（1-2小时）
 
-**位置**: `npu-course-picker.user.js` 第376-388行
+**位置**: 在 `fetchCourseTableFromUrl` 函数中查找错误处理部分
 
 **当前代码**:
 ```javascript
@@ -58,7 +58,7 @@ if (!response.ok) {
 
 #### 任务2: 添加数据验证（1-2小时）
 
-**位置**: 在 `parseCourseTableFromHTML` 函数后添加新函数
+**步骤1**: 在文件中添加新的验证函数（建议放在 `parseCourseTableFromHTML` 函数后）
 
 **添加代码**:
 ```javascript
@@ -88,9 +88,9 @@ function validateCourse(course) {
 }
 ```
 
-**位置**: 修改 `generateCSV` 函数开始部分（第437-442行）
+**步骤2**: 修改 `generateCSV` 函数的开始部分
 
-**替换**:
+**在函数中找到并替换**:
 ```javascript
 function generateCSV(courses) {
     if (!courses || courses.length === 0) {
@@ -118,7 +118,7 @@ function generateCSV(courses) {
 
 #### 任务3: 使用更安全的DOM操作（15分钟）
 
-**位置**: `processAllInOne` 函数第602-604行
+**位置**: 在 `processAllInOne` 函数中查找创建临时div的代码
 
 **当前代码**:
 ```javascript
@@ -204,21 +204,19 @@ function downloadFile(content, filename, mimeType) {
 ```markdown
 ## 更新日志
 
-### v2.1 (最新版本)
+### v2.1 (开发中)
 
-#### 改进
-- ✅ 增强错误处理，提供更详细的错误信息和解决建议
-- ✅ 添加课程数据验证，自动过滤不完整数据
-- ✅ 使用DOMParser替代innerHTML，提升安全性
-- ✅ 提取公共函数，提高代码可维护性
+#### 计划改进
+- 🔄 增强错误处理，提供更详细的错误信息和解决建议
+- 🔄 添加课程数据验证，自动过滤不完整数据
+- 🔄 使用DOMParser替代innerHTML，提升安全性
+- 🔄 提取公共函数，提高代码可维护性
 
-#### 修复
-- 🐛 修复某些情况下数据解析失败的问题
-- 🐛 改进文件命名处理
-
-### v2.0
+### v2.0 (当前版本)
 ...
 ```
+
+**注意**: 完成所有改进后，将版本号更新为 v2.1，并更新脚本文件头部的版本号。
 
 ## 📋 完整检查清单
 
@@ -320,10 +318,10 @@ git commit -m "feat: 添加数据验证功能"
 
 当您完成所有改进后：
 
-1. 更新版本号为 v2.1
-2. 在 README 中添加更新日志
-3. 创建 git tag: `git tag v2.1`
-4. 考虑分享到用户脚本社区
+1. 更新脚本文件中的版本号（在文件头部的 @version 字段）
+2. 在 README 中更新版本日志
+3. 提交代码并创建 git tag（例如：`git tag v2.1.0`）
+4. 考虑分享到用户脚本社区（如 Greasy Fork）
 
 ---
 
