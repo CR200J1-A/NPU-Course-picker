@@ -52,7 +52,7 @@ html格式的获取参考了呱唧的实现（[qllokirin/nonebot-plugin-npu: 翱
 ### 1. 安装
 
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 浏览器扩展
-2. 打开 `DownLoadCourse.js.js` 文件，复制全部内容
+2. 打开 `npu-course-picker.user.js` 文件，复制全部内容
 3. 在Tampermonkey中创建新脚本，粘贴内容并保存
 
 ### 2. 使用步骤
@@ -154,12 +154,10 @@ html格式的获取参考了呱唧的实现（[qllokirin/nonebot-plugin-npu: 翱
 
 ## 更新日志
 
----
+### v2.0 (当前版本)
 
-
-
-### v1.0 (当前版本)
-
+- ✨ 重命名文件为标准用户脚本命名 `npu-course-picker.user.js`
+- ✨ 更新了html获取的bug，只留下最原始的JSON格式的课表信息
 - ✨ 整合HTML获取和CSV解析功能
 - ✨ 新增一键处理功能
 - ✨ 改进用户界面，增加多功能按钮
@@ -168,12 +166,6 @@ html格式的获取参考了呱唧的实现（[qllokirin/nonebot-plugin-npu: 翱
 - ✨ 改进HTML文件格式和样式
 - ✨ 优化CSV解析算法
 - ✨ 增加调试功能
-
----
-
-V 1.1 
-
-+ ✨更新了html获取的bug，只留下最原始的JSON格式的课表信息
 
 ### 数据获取方式
 
